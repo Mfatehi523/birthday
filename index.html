@@ -44,6 +44,16 @@
             cursor: pointer;
             font-size: 30px;
         }
+        #countdownTimer.birthday-message {
+            font-size: 60px;
+            font-weight: bold;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 25px 40px;
+            border-radius: 30px;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.8);
+            max-width: 80%;
+        }
         .flying-cat, .flying-cat-bottom, .flying-cat-middle, .flying-cat-tmiddle {
             position: fixed;
             width: 100px;
@@ -80,7 +90,6 @@
     <div class="content">
         <div class="text-box">
             <h1>Welcome to My Website</h1>
-            <p>I am Mohammed Fatehi.</p>
         </div>
         <button id="birthdayButton">Click Me!</button> <!-- Button moved inside .content -->
         <div id="countdownTimer"></div>
@@ -106,6 +115,7 @@
           if (timeLeft <= 0) {
               clearInterval(timerId);
               countdownTimer.innerText = 'Happy Birthday Zainab! 9/11 gang';
+              countdownTimer.classList.add('birthday-message');
           }
       }, 1000);
   });
